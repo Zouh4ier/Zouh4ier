@@ -105,7 +105,7 @@
     <text x="40" y="282" class="mono" font-size="17" fill="#00F0FF">
       <tspan fill="#FF003C">&gt;</tspan> SYS.STATUS: <tspan fill="#FCEE0A" class="pulse">ONLINE</tspan> <tspan class="blink" fill="#FCEE0A">█</tspan>
     </text>
-    <text x="1160" y="70" class="mono" font-size="14" fill="#00F0FF" text-anchor="end" opacity=".85">RED TEAM // BLUE TEAM // ICE BREAKER</text>
+    <text x="1160" y="70" class="mono" font-size="14" fill="#00F0FF" text-anchor="end" opacity=".85">------ // ------ // ------</text>
     <text x="40" y="70" class="mono" font-size="14" fill="#FF003C" opacity=".85">[ THREAT LEVEL: <tspan class="pulse">MAX</tspan> ]</text>
 
     <!-- moving scanline -->
