@@ -102,16 +102,16 @@ class Netrunner:
 
 <img src="./assets/divider.svg" width="100%"/>
 
-## `> netstat --user YOUR_USERNAME`
+## `> netstat --user Zouh4ier`
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FCEE0A&icon_color=FF003C&text_color=00F0FF&ring_color=FCEE0A&rank_icon=github" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FCEE0A&text_color=00F0FF" alt="top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Zouh4ier&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FCEE0A&icon_color=FF003C&text_color=00F0FF&ring_color=FCEE0A&rank_icon=github" alt="stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zouh4ier&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FCEE0A&text_color=00F0FF" alt="top languages"/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=0D0D0D&ring=FCEE0A&fire=FF003C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F0FF&sideLabels=FCEE0A&dates=888888&stroke=FCEE0A" alt="streak"/>
+<img src="https://streak-stats.demolab.com?user=Zouh4ier&hide_border=true&background=0D0D0D&ring=FCEE0A&fire=FF003C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F0FF&sideLabels=FCEE0A&dates=888888&stroke=FCEE0A" alt="streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D0D0D&color=00F0FF&line=FCEE0A&point=FF003C&area=true&area_color=FF003C&title_color=FCEE0A&hide_border=true" alt="activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Zouh4ier&bg_color=0D0D0D&color=00F0FF&line=FCEE0A&point=FF003C&area=true&area_color=FF003C&title_color=FCEE0A&hide_border=true" alt="activity graph"/>
 
 </div>
 
