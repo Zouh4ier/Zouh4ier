@@ -1,9 +1,3 @@
-<!-- ═══════════════════════════════════════════════════════════════
-     CYBERPUNK PROFILE README
-     Replace every YOUR_USERNAME with your GitHub username,
-     and YOUR_THM / YOUR_HTB_ID / links with your own.
-     ═══════════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
 <img src="./assets/cyberpunk-banner.svg" width="100%" alt="Cyberpunk banner"/>
@@ -25,7 +19,7 @@
 ```python
 class Netrunner:
     def __init__(self):
-        self.handle    = "YOUR_HANDLE"
+        self.handle    = "Zouh4ier"
         self.role      = "Cybersecurity Engineering Student"
         self.location  = "Night City // Earth"
         self.focus     = ["Penetration Testing", "Network Security", "Malware Analysis"]
