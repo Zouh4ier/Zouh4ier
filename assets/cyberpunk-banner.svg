@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <style>
+    .title { font-family: 'Orbitron','Rajdhani','Arial Black','Segoe UI Black',Impact,sans-serif; font-weight: 900; font-size: 86px; letter-spacing: 8px; }
+    .mono  { font-family: 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; font-weight: 700; }
+    .sub   { font-family: 'Rajdhani','Orbitron','Segoe UI','Arial',sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 7px; }
+
+    .glitch-r { animation: gr 3s infinite steps(1); }
+    .glitch-c { animation: gc 3s infinite steps(1); }
+    .main     { animation: flick 3s infinite steps(1); }
+    @keyframes gr { 0%,86%,100% { transform: translate(0,0); opacity: 0 }
+                    87% { transform: translate(-9px,3px); opacity: .9 }
+                    89% { transform: translate(7px,-2px); opacity: .9 }
+                    91% { transform: translate(-4px,0); opacity: .9 }
+                    93% { transform: translate(0,0); opacity: 0 } }
+    @keyframes gc { 0%,86%,100% { transform: translate(0,0); opacity: 0 }
+                    87% { transform: translate(8px,-3px); opacity: .9 }
+                    89% { transform: translate(-6px,2px); opacity: .9 }
+                    91% { transform: translate(5px,1px); opacity: .9 }
+                    93% { transform: translate(0,0); opacity: 0 } }
+    @keyframes flick { 0%,86%,93%,100% { opacity: 1 } 88% { opacity: .4 } 90% { opacity: 1 } 92% { opacity: .6 } }
+
+    .bars rect { opacity: 0; animation: bar 3s infinite steps(1); }
+    .bars rect:nth-child(2) { animation-delay: .08s }
+    .bars rect:nth-child(3) { animation-delay: .16s }
+    @keyframes bar { 0%,86%,94%,100% { opacity: 0 } 87%,91% { opacity: .85 } 89% { opacity: 0 } }
+
+    .scan  { animation: scan 4s linear infinite; }
+    @keyframes scan { from { transform: translateY(-40px) } to { transform: translateY(340px) } }
+
+    .grid  { animation: grid 6s linear infinite; }
+    @keyframes grid { from { transform: translateY(0) } to { transform: translateY(40px) } }
+
+    .blink { animation: blink 1s infinite steps(1); }
+    @keyframes blink { 50% { opacity: 0 } }
+
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+
+    .dash  { stroke-dasharray: 14 10; animation: dash 1.2s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -48 } }
+  </style>
+
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#00F0FF" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" fill-opacity=".28"/>
+    </pattern>
+    <linearGradient id="scanG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00F0FF" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glowY" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowSoft" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame">
+      <polygon points="0,0 1160,0 1200,40 1200,320 40,320 0,280"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- background -->
+    <rect width="1200" height="320" fill="#07070C"/>
+    <g class="grid"><rect y="-40" width="1200" height="400" fill="url(#g)"/></g>
+    <rect width="1200" height="320" fill="url(#lines)"/>
+
+    <!-- yellow corner slab -->
+    <polygon points="0,0 330,0 300,34 0,34" fill="#FCEE0A"/>
+    <text x="18" y="23" class="mono" font-size="15" fill="#07070C">NET//RUN :: v2.0.77</text>
+    <polygon points="1200,286 880,286 850,320 1200,320" fill="#FF003C"/>
+    <text x="1182" y="309" class="mono" font-size="14" fill="#07070C" text-anchor="end">ACCESS GRANTED</text>
+
+    <!-- side ticks -->
+    <g fill="#FCEE0A" opacity=".8">
+      <rect x="24" y="80" width="4" height="22"/><rect x="24" y="110" width="4" height="8"/><rect x="24" y="126" width="4" height="40"/>
+      <rect x="1172" y="150" width="4" height="40"/><rect x="1172" y="198" width="4" height="8"/><rect x="1172" y="214" width="4" height="22"/>
+    </g>
+
+    <!-- glitch title -->
+    <g text-anchor="middle">
+      <text x="600" y="168" class="title glitch-r" fill="#FF003C">Zouh4ier</text>
+      <text x="600" y="168" class="title glitch-c" fill="#00F0FF">Zouh4ier</text>
+      <text x="600" y="168" class="title main" fill="#FCEE0A" filter="url(#glowY)">Zouh4ier</text>
+    </g>
+
+    <!-- glitch slices -->
+    <g class="bars">
+      <rect x="260" y="112" width="380" height="7" fill="#00F0FF"/>
+      <rect x="520" y="140" width="460" height="5" fill="#FF003C"/>
+      <rect x="330" y="158" width="260" height="4" fill="#FCEE0A"/>
+    </g>
+
+    <!-- subtitle -->
+    <line x1="250" y1="196" x2="950" y2="196" stroke="#FCEE0A" stroke-width="2" class="dash" opacity=".7"/>
+    <text x="600" y="234" class="sub" fill="#00F0FF" text-anchor="middle" filter="url(#glowSoft)">CYBERSECURITY ENGINEERING STUDENT</text>
+
+    <!-- terminal footer -->
+    <text x="40" y="282" class="mono" font-size="17" fill="#00F0FF">
+      <tspan fill="#FF003C">&gt;</tspan> SYS.STATUS: <tspan fill="#FCEE0A" class="pulse">ONLINE</tspan> <tspan class="blink" fill="#FCEE0A">█</tspan>
+    </text>
+    <text x="1160" y="70" class="mono" font-size="14" fill="#00F0FF" text-anchor="end" opacity=".85">RED TEAM // BLUE TEAM // ICE BREAKER</text>
+    <text x="40" y="70" class="mono" font-size="14" fill="#FF003C" opacity=".85">[ THREAT LEVEL: <tspan class="pulse">MAX</tspan> ]</text>
+
+    <!-- moving scanline -->
+    <rect class="scan" x="0" y="0" width="1200" height="40" fill="url(#scanG)"/>
+  </g>
+
+  <!-- neon frame -->
+  <polygon points="1,1 1159,1 1199,41 1199,319 41,319 1,279" fill="none" stroke="#FCEE0A" stroke-width="2" filter="url(#glowSoft)"/>
+</svg>

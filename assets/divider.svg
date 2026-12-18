@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24">
+  <style>
+    .run { animation: run 2.6s linear infinite; }
+    @keyframes run { from { transform: translateX(-260px) } to { transform: translateX(1200px) } }
+    .dash { stroke-dasharray: 6 8; animation: d 1s linear infinite; }
+    @keyframes d { to { stroke-dashoffset: -28 } }
+  </style>
+  <defs>
+    <linearGradient id="beam" x1="0" x2="1">
+      <stop offset="0" stop-color="#FF003C" stop-opacity="0"/>
+      <stop offset=".6" stop-color="#FF003C"/>
+      <stop offset="1" stop-color="#FCEE0A"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <polygon points="0,12 14,4 30,4 30,20 14,20" fill="#FCEE0A"/>
+  <polygon points="1200,12 1186,4 1170,4 1170,20 1186,20" fill="#FCEE0A"/>
+  <line x1="40" y1="12" x2="1160" y2="12" stroke="#00F0FF" stroke-opacity=".5" stroke-width="2" class="dash"/>
+  <rect class="run" x="0" y="10" width="240" height="4" fill="url(#beam)" filter="url(#glow)"/>
+</svg>
