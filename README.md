@@ -127,7 +127,7 @@ class Netrunner:
 
 <br/><br/>
 
-<img width="100%" src="https://raw.githubusercontent.com/Zouh4ier/Zouh4ier/output/snake-cyberpunk.svg" alt="snake eating contributions"/>
+<img width="100%" src="./assets/cyberpunk-fight.svg" alt="cyberpunk netrunner fighting a security mech"/>
 
 <sub><code>// CONNECTION TERMINATED — SEE YOU IN NIGHT CITY, CHOOM //</code></sub>
 
