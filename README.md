@@ -30,7 +30,6 @@ class Netrunner:
         self.location  = "Night City // Earth"
         self.focus     = ["Penetration Testing", "Network Security", "Malware Analysis"]
         self.learning  = ["Active Directory attacks", "Reverse Engineering", "Cloud Security","AI"]
-        #self.certs     = ["In progress:"]   
         self.motto     = "Chrome up."
 
     def status(self):
