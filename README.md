@@ -111,7 +111,7 @@ class Netrunner:
 
 <img src="https://streak-stats.demolab.com?user=Zouh4ier&hide_border=true&background=0D0D0D&ring=FCEE0A&fire=FF003C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F0FF&sideLabels=FCEE0A&dates=888888&stroke=FCEE0A" alt="streak"/>
 
-<img width="100%" src="https://ghchart.rshah.org/FCEE0A/Zouh4ier" alt="contribution chart"/>username=Zouh4ier&bg_color=0D0D0D&color=00F0FF&line=FCEE0A&point=FF003C&area=true&area_color=FF003C&title_color=FCEE0A&hide_border=true" alt="activity graph"/>
+<img width="100%" src="https://ghchart.rshah.org/FCEE0A/Zouh4ier" alt="contribution chart"/>
 
 </div>
 
