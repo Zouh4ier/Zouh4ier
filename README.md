@@ -1,128 +1,43 @@
-<div align="center">
+<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="32" alt="waving hand"/>, I'm Zouhaier Karoui</h1>
 
-<img src="./assets/cyberpunk-banner.svg" width="100%" alt="Cyberpunk banner"/>
+<h3 align="center">Cybersecurity Engineering Student</h3>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2800&pause=700&color=FCEE0A&center=true&vCenter=true&width=760&lines=%3E+Wake+up%2C+samurai.+We+have+a+network+to+secure.;%3E+Breaking+ICE+%7C+Hunting+threats+%7C+Hardening+systems;%3E+Cybersecurity+Engineering+Student;%3E+Red+Team+by+night.+Blue+Team+by+day." alt="Typing SVG"/>
-</a>
+- 🔐 I focus on **penetration testing, network security and malware analysis**
+- 🌱 I'm currently learning **Active Directory security, reverse engineering and cloud security**
+- 🎯 I practise on [Hack The Box](https://profile.hackthebox.com/profile/019caf14-7bbc-70f4-8c18-c33599078f21)
+- 🧰 Security tools I use: **Burp Suite, Nmap, Metasploit, Wireshark, Splunk, Ghidra**
+- 💼 I'm open to **cybersecurity internships and junior roles**
 
-<br/>
+---
 
-<img src="https://komarev.com/ghpvc/?username=Zouh4ier&label=NETRUNNERS+CONNECTED&color=FF003C&style=for-the-badge" alt="profile views"/>
+<h3 align="center">Featured Projects</h3>
 
-</div>
+- 🛡️ **[EtherShield](https://github.com/Zouh4ier/EtherShield)**: a smart contract security lab with tested exploits, fixes and audit write-ups. I did the `tx.origin` phishing, denial of service and signature replay labs.
+- 🖥️ **SecureOps** ([frontend](https://github.com/notAnKy/secureops-frontend), [backend](https://github.com/notAnKy/secureops-backend)): a platform for requesting and managing cybersecurity services, built by a team of three.
+- 🤖 **[StudyAI](https://github.com/Zouh4ier/StudyAI)**: an AI study assistant that summarises documents, answers questions and generates quizzes.
 
-<img src="./assets/divider.svg" width="100%"/>
+---
 
-## `> whoami`
+<h3 align="center">Connect with me</h3>
 
-```python
-class Netrunner:
-    def __init__(self):
-        self.handle    = "Zouh4ier"
-        self.role      = "Cybersecurity Engineering Student"
-        self.location  = "Night City // Earth"
-        self.focus     = ["Penetration Testing", "Network Security", "Malware Analysis"]
-        self.learning  = ["Active Directory attacks", "Reverse Engineering", "Cloud Security","AI"]
-        self.motto     = "Chrome up."
-
-    def status(self):
-        return "ONLINE // jacked in, scanning the Net..."
-```
-
-<img src="./assets/divider.svg" width="100%"/>
-
-## `> cyberdeck --list-programs`
-
-### ⚡ Offensive Security
-<p>
-  <img src="https://img.shields.io/badge/Kali_Linux-0D0D0D?style=for-the-badge&logo=kalilinux&logoColor=FCEE0A"/>
-  <img src="https://img.shields.io/badge/Parrot_OS-0D0D0D?style=for-the-badge&logo=parrotsecurity&logoColor=00F0FF"/>
-  <img src="https://img.shields.io/badge/Metasploit-0D0D0D?style=for-the-badge&logo=metasploit&logoColor=FF003C"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-0D0D0D?style=for-the-badge&logo=burpsuite&logoColor=FCEE0A"/>
-  <img src="https://img.shields.io/badge/Nmap-0D0D0D?style=for-the-badge&logo=gnometerminal&logoColor=00F0FF"/>
-  <img src="https://img.shields.io/badge/OWASP-0D0D0D?style=for-the-badge&logo=owasp&logoColor=FF003C"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/zouhaier-karoui-96689725b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://profile.hackthebox.com/profile/019caf14-7bbc-70f4-8c18-c33599078f21"><img src="https://img.shields.io/badge/Hack_The_Box-1A2332?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box"/></a>
 </p>
 
-### 🛡️ Defensive & Analysis
-<p>
-  <img src="https://img.shields.io/badge/Wireshark-0D0D0D?style=for-the-badge&logo=wireshark&logoColor=00F0FF"/>
-  <img src="https://img.shields.io/badge/Splunk-0D0D0D?style=for-the-badge&logo=splunk&logoColor=FCEE0A"/>
-  <img src="https://img.shields.io/badge/Ghidra-0D0D0D?style=for-the-badge&logo=ghidra&logoColor=FF003C"/>
-  <img src="https://img.shields.io/badge/Snort-0D0D0D?style=for-the-badge&logo=snort&logoColor=00F0FF"/>
+---
+
+<h3 align="center">Languages and Tools</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40" alt="C" title="C"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" width="40" height="40" alt="PowerShell" title="PowerShell"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40" alt="React" title="React"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" title="FastAPI"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kalilinux/kalilinux-original.svg" width="40" height="40" alt="Kali Linux" title="Kali Linux"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git"/>
 </p>
-
-### 💾 Languages & Scripting
-<p>
-  <img src="https://img.shields.io/badge/Python-0D0D0D?style=for-the-badge&logo=python&logoColor=FCEE0A"/>
-  <img src="https://img.shields.io/badge/C-0D0D0D?style=for-the-badge&logo=c&logoColor=00F0FF"/>
-  <img src="https://img.shields.io/badge/Bash-0D0D0D?style=for-the-badge&logo=gnubash&logoColor=FF003C"/>
-  <img src="https://img.shields.io/badge/PowerShell-0D0D0D?style=for-the-badge&logo=powershell&logoColor=00F0FF"/>
-  <img src="https://img.shields.io/badge/JavaScript-0D0D0D?style=for-the-badge&logo=javascript&logoColor=FCEE0A"/>
-  <img src="https://img.shields.io/badge/SQL-0D0D0D?style=for-the-badge&logo=mysql&logoColor=FF003C"/>
-</p>
-
-### 🌐 Systems & Infra
-<p>
-  <img src="https://img.shields.io/badge/Linux-0D0D0D?style=for-the-badge&logo=linux&logoColor=FCEE0A"/>
-  <img src="https://img.shields.io/badge/Docker-0D0D0D?style=for-the-badge&logo=docker&logoColor=00F0FF"/>
-  <img src="https://img.shields.io/badge/Cisco-0D0D0D?style=for-the-badge&logo=cisco&logoColor=FF003C"/>
-  <img src="https://img.shields.io/badge/Git-0D0D0D?style=for-the-badge&logo=git&logoColor=FCEE0A"/>
-  <img src="https://img.shields.io/badge/VirtualBox-0D0D0D?style=for-the-badge&logo=virtualbox&logoColor=00F0FF"/>
-</p>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-## `> scan --training-grounds`
-
-<div align="center">
-
-<!-- <a href="https://tryhackme.com/p/YOUR_THM">
-  <img src="https://img.shields.io/badge/TryHackMe-0D0D0D?style=for-the-badge&logo=tryhackme&logoColor=FF003C"/>
-</a>
--->
-<a href="https://profile.hackthebox.com/profile/019caf14-7bbc-70f4-8c18-c33599078f21?utm_medium=copy_url">
-  <img src="https://img.shields.io/badge/Hack_The_Box-0D0D0D?style=for-the-badge&logo=hackthebox&logoColor=9FEF00"/>
-</a>
-<!-- <a href="https://ctftime.org/team/YOUR_TEAM_ID">
-  <img src="https://img.shields.io/badge/CTFtime-0D0D0D?style=for-the-badge&logo=ctftime&logoColor=FCEE0A"/>
-</a> -->
-
-<!-- Optional TryHackMe live badge (uncomment):
-<img src="https://tryhackme-badges.s3.amazonaws.com/YOUR_THM.png" alt="TryHackMe"/>
--->
-
-</div>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-## `> netstat --user Zouh4ier`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Zouh4ier&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FCEE0A&icon_color=FF003C&text_color=00F0FF&ring_color=FCEE0A&rank_icon=github" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zouh4ier&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FCEE0A&text_color=00F0FF" alt="top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=Zouh4ier&hide_border=true&background=0D0D0D&ring=FCEE0A&fire=FF003C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F0FF&sideLabels=FCEE0A&dates=888888&stroke=FCEE0A" alt="streak"/>
-
-<img width="100%" src="https://ghchart.rshah.org/FCEE0A/Zouh4ier" alt="contribution chart"/>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-## `> ping --establish-link`
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/zouhaier-karoui-96689725b/"><img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=00F0FF"/></a>
-<!-- <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=protonmail&logoColor=FCEE0A"/></a>
-<a href="https://medium.com/@YOUR_HANDLE"><img src="https://img.shields.io/badge/Writeups-0D0D0D?style=for-the-badge&logo=medium&logoColor=FF003C"/></a> -->
-
-<br/><br/>
-
-<img width="100%" src="./assets/cyberpunk-fight.svg" alt="cyberpunk netrunner fighting a security mech"/>
-
-<sub><code>// CONNECTION TERMINATED — SEE YOU IN NIGHT CITY, CHOOM //</code></sub>
-
-</div>
