@@ -39,5 +39,11 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kalilinux/kalilinux-original.svg" width="40" height="40" alt="Kali Linux" title="Kali Linux"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/PapirusDevelopmentTeam/papirus-icon-theme/master/Papirus/64x64/apps/burp.svg" width="40" height="40" alt="Burp Suite" title="Burp Suite"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/PapirusDevelopmentTeam/papirus-icon-theme/master/Papirus/64x64/apps/nmap.svg" width="40" height="40" alt="Nmap" title="Nmap"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/PapirusDevelopmentTeam/papirus-icon-theme/master/Papirus/64x64/apps/metasploit.svg" width="40" height="40" alt="Metasploit" title="Metasploit"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/png/wireshark.png" width="40" height="40" alt="Wireshark" title="Wireshark"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/splunk.svg" width="40" height="40" alt="Splunk" title="Splunk"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/master/Ghidra/Framework/Gui/src/main/resources/images/GhidraIcon64.png" width="40" height="40" alt="Ghidra" title="Ghidra"/>
 </p>
